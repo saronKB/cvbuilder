@@ -1,0 +1,87 @@
+:root {
+    --bg-app: #ffffff;
+    --bg-surface: #ffffff;
+    --ink-primary: #09090b;
+    --ink-secondary: #52525b;
+    --border-subtle: #e4e4e7;
+    --border-strong: #09090b;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body,
+#root {
+    background-color: #ffffff !important;
+    color: var(--ink-primary);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.5;
+    min-height: 100vh;
+    width: 100%;
+    max-width: none !important;
+    border: none !important;
+    text-align: left !important;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 13px;
+    transition: all 0.15s ease;
+}
+
+.btn-primary {
+    background: var(--ink-primary);
+    color: #ffffff;
+    border: 1px solid var(--ink-primary);
+    padding: 8px 16px;
+}
+
+.btn-primary:hover {
+    background: #27272a;
+}
+
+.btn-ghost {
+    background: #ffffff;
+    color: var(--ink-primary);
+    border: 1px solid var(--border-subtle);
+    padding: 8px 14px;
+}
+
+.btn-ghost:hover {
+    border-color: var(--ink-primary);
+}
+
+.workspace {
+    display: grid;
+    grid-template-columns: 460px 1fr;
+    min-height: calc(100vh - 64px);
+    background-color: #fafafa;
+}
+
+@media print {
+    body {
+        background: #ffffff;
+    }
+
+    .no-print {
+        display: none !important;
+    }
+
+    .workspace {
+        display: block;
+        background: #ffffff;
+    }
+}
+
+@media (max-width: 1100px) {
+    .workspace {
+        grid-template-columns: 1fr;
+    }
+}
